@@ -1,7 +1,7 @@
 <div align="center">
 
 # 🔐 iOS-Meta-Business-Suite-SSL-Pinning-Bypass
-📡 Capture and inspect Meta Business Suitee's network traffic on iOS — no jailbreak required.
+SSL pinning bypass for Meta Business Suite on iOS to inspect HTTPS traffic on non-jailbroken devices.
 
 > 💡 **GOOD NEWS:** You do **not** need a jailbroken device to use this! It works flawlessly on **non-jailbroken** devices and has been successfully tested using **Mitmproxy**.
 
@@ -10,14 +10,14 @@
 ---
 
 ## 📌 Latest Bypassed and Tested App Details
-- App version: **509.0.0.24.104**
+- App version: **519.0.0.34.101**
 - Tools Used for test: [Mitmproxy](https://mitmproxy.org/), [Reqable](https://reqable.com/).
 - For any inquiries, please contact me on Telegram [https://t.me/SHAJON](https://t.me/SHAJON)
 
 ---
 
 ## 🎥 Evidence
-![Business Suite iOS](assets/v509.jpg)
+![Business Suite iOS](assets/v519.png)
 
 ---
 
@@ -36,33 +36,6 @@
 
 ---
 
-## 📦 For Demo - Download Modified IPA
-  - For any issues, contact me on Telegram. Read [setup process](#-setup-process) carefully before use.
-  - Please note that the latest version is a paid release and is not available for free download.
-  - Check the **Releases** section for the free version or click download link below.
-<table width="100%">
-  <thead>
-    <tr>
-      <th align="center">Package Name</th>
-      <th align="center">Version</th>
-      <th align="center">Status</th>
-      <th align="center">Non-Jailbreak</th>
-      <th align="center">Download link</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><code>com.facebook.PageAdminApp</code></td>
-      <td align="center">509.0.0.24.104</td>
-      <td align="center">✅ Bypassed</td>
-      <td align="center">✅ Yes</td>
-      <td align="center"><a href="https://t.me/SHAJON">Contact Telegram</a></td>
-    </tr>
-  </tbody>
-</table>
-
----
-
 <div align="center">
 
 ### ⭐ Found this useful?
@@ -74,17 +47,19 @@
 ---
 
 ## 📱 Requirements
-1. 📱 **Operating System:** iOS or iPadOS 17.0 and above.
-2. 🔓 **Device Status:** Non-jailbroken devices are fully supported (no jailbreak required).
+1. 📱 **Operating System:** iOS or iPadOS 16.3 and above.
+2. 🔓 **Device Status:** Works on standard **non-jailbroken** devices (no jailbreak required; jailbroken devices are also supported).
 3. 🔄 **Traffic Analysis Tools:** A proxy tool for network traffic interception, such as [Mitmproxy](https://mitmproxy.org/) or [Reqable](https://reqable.com/).
 
 ---
 
 ## 🔧 Setup Process
- 1. ⬇️ **Download the IPA file** from the repository's Releases section.
- 2. 🔄 **Install the IPA** using [Feather](https://github.com/CLARATION/Feather) or [Ksign](https://github.com/Nyasami/Ksign). *(Note: Use your personal certificate. Do NOT use public iOS IPA signing certificates.)*
+ 1. ⬇️ **Download the IPA file** from our Telegram bot ([https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)).
+ 2. 🔄 **Install the IPA** using any IPA signer app from **[https://sign.shajon.dev/](https://sign.shajon.dev/)** to sign and install the `.ipa` on your device.
+    - 🎥 *Need help installing?* Open **[https://t.me/sslbypass_bot](https://t.me/sslbypass_bot)** and check the **Tutorial** section for a step-by-step video guide.
  3. ⚙️ **Configure the local proxy** (e.g., mitmproxy) in your device's Wi-Fi settings.
- 4. 🚀 **Open the Meta Business Suite app**. You will immediately see a popup: *"Allow 'Meta Business Suite' to find devices on local networks?"*. ⚠️ You **MUST** tap **Allow**. Once allowed, all traffic will be seamlessly captured in `mitmproxy/mitmweb` without any issues.
+ 4. 🚀 **Open the Meta Business Suite app**. You will immediately see a popup: **"Allow 'Meta Business Suite' to find devices on local networks?"**.
+ ⚠️ You **MUST** tap **Allow**. Once allowed, all traffic will be seamlessly captured in `mitmproxy/mitmweb` without any issues.
 
 ---
 
